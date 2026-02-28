@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Page 5</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<iframe src="music.html" allow="autoplay" style="display:none;"></iframe>
+
+<div class="card">
+    <h1>เบบี๋น่ารักจังเลยย ❤️</h1>
+    <img src="img5.jpg">
+    <p>ทุกครั้งที่ได้อยู่กับบี๋มันพิเศษมากๆเลยนะคั้บบ </p>
+
+    <button class="btn" onclick="showPopup()">เซอร์ไพรส์ 💖</button>
+    <br>
+    <a href="page5.html" class="btn">หน้าถัดไป ➜</a>
+</div>
+
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h2>รักนะ ขอบคุณมากๆนะคั้บ 💕</h2>
+        <p>หน้าสุดท้ายแยะ ขอบคุณที่เข้ามาในชีวิตเค้านะคะ ขอบคุณที่อย่างที่ให้มาเลย 
+            อยู่กับเค้าไปนานๆนะคั้บจับมือกันผ่านทุกๆเรื่องไปด้วยกันนะเค้าไม่รู้จะให้อะไรบี๋เลย 
+            แต่ที่เค้าทำให้เค้าเต็มใจมากๆนะคั้บ รักมากๆเลยน้าถึงเค้าจะดื้อจะซน ไม่ค่อยมีเวลาให้เลย
+            เค้าขอโทดทุกเรื่องที่ผ่านมาเลยนะคั้บ อยู่ด้วยกันไปนานๆนะคั้บ ✨</p>
+        <button class="btn" onclick="closePopup()">ปิด</button>
+    </div>
+</div>
+
+<script>
+function showPopup(){
+    document.getElementById("popup").style.display="flex";
+}
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>

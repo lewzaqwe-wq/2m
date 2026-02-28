@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Page 3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<iframe src="music.html" allow="autoplay" style="display:none;"></iframe>
+
+<div class="card">
+    <h1>รูปที่เราไปเดินป่ากาน ❤️</h1>
+    <img src="img3.jpg">
+    <p>เค้าขอบคุณทุกอย่างเลยน้าา ที่เธอให้เค้ามา</p>
+
+    <button class="btn" onclick="showPopup()">เซอร์ไพรส์ 💖</button>
+    <br>
+    <a href="page4.html" class="btn">หน้าถัดไป ➜</a>
+</div>
+
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h2>รักนะคั้บบ 💕</h2>
+        <p>เธอคือคนสำคัญที่สุดเลย ✨</p>
+        <button class="btn" onclick="closePopup()">ปิด</button>
+    </div>
+</div>
+
+<script>
+function showPopup(){
+    document.getElementById("popup").style.display="flex";
+}
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>
